@@ -3,8 +3,6 @@
 #include <fstream>
 #include <sstream>
 
-// TODO Adam: temporary so the menu runs, replace with the real one
-
 bool CityData::loadFromFile(const std::string& path, std::size_t limit, std::string& err) {
     std::ifstream in(path);
     if (!in) {

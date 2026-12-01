@@ -1,8 +1,7 @@
 #include <cstdlib>
 #include "Menu.h"
 
-// you can give it a file (and how many cities) to load right away
-// ex: Main data/usa100k.txt 1000
+// you can give it a file to load right away
 int main(int argc, char* argv[]) {
     Menu menu;
 
