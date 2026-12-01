@@ -21,3 +21,18 @@ Use a makefile command such as `make` or `mingw32-make` to initiate the build pr
 ### Step 3
 
 The built executable will be named **"main.exe"**. Run this executable.
+
+
+
+
+# Running the Code
+
+The UI for this project is clear enough as is, so this section will be short. Ensure that you have loaded a dataset and have chosen a starting city before running either of the algorithms.
+
+## Choosing a starting city
+
+When choosing a starting city, you must address them by a numerical ID, rather than by name. City IDs range from 1 to the number of cities loaded from the dataset.
+
+## Command Line Arguments
+
+You can also provide the name of the dataset file as well as the number of cities to load as command-line arguments when running the **main.exe** executable. For example, `main.exe "data/usa100k.txt" 1000` will load 1000 cities from the usa100k.txt file.
